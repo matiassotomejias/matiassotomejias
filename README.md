@@ -6,9 +6,9 @@ AI engineer and researcher in Santiago, Chile. I build multi-agent systems and c
 
 ### Now
 
-**Hybrid biped locomotion in MuJoCo**, the continuation of my MSc thesis. A base gait optimized with CMA-ES, corrected by a residual PPO policy. A teacher with a privileged height map is distilled with DAgger into a student that only has proprioception and a depth camera on its head. [Project page](https://matiassotomejias.com/en/projects/hybrid-locomotion/)
+**Hybrid biped locomotion in MuJoCo**, the continuation of my MSc thesis. A base gait optimized with CMA-ES, corrected by a residual PPO policy. A teacher with a privileged height map is distilled with DAgger into a student that only has proprioception and a depth camera on its head. In version 0.2 the student completes 100 % of the episodes on the easiest terrain and 33 % on level 3, as well as the teacher, while the gait alone always falls. [Project page](https://matiassotomejias.com/en/projects/hybrid-locomotion/)
 
-<img src="assets/khr-teacher-student.gif" alt="Teacher and student policies walking the KHR-3HV biped over the same rough terrain in MuJoCo" width="100%">
+<img src="assets/khr-teacher-student.gif" alt="Version 0.2 on terrain level 1: the base gait alone falls, while the teacher and the student keep walking the KHR-3HV biped in MuJoCo" width="100%">
 
 ### Research interests
 
