@@ -2,7 +2,7 @@
 
 AI engineer and researcher in Santiago, Chile. I build multi-agent systems and computer vision for production, and I do research on robots that learn to walk on rough terrain. MSc in Computer Science, Universidad Andrés Bello.
 
-[Website](https://matiassotomejias.com/en/) · [Google Scholar](https://scholar.google.com/citations?user=q4YGpYsAAAAJ) · [ORCID](https://orcid.org/0009-0006-3196-9692) · [LinkedIn](https://linkedin.com/in/matias-soto-mejias-3204412a2)
+[Website](https://matiassotomejias.com/en/) · [Google Scholar](https://scholar.google.com/citations?user=q4YGpYsAAAAJ) · [ORCID](https://orcid.org/0009-0006-3196-9692) · [LinkedIn](https://linkedin.com/in/matiassotomejias)
 
 ### Now
 
